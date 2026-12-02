@@ -25,3 +25,14 @@ test('发行签收对应出厂包而非另区待检包', () => {
     assert(facts.some(row => row.bundle === bundle && row.edition === edition && Number(count) <= row.sheets && row.operation === 'RELEASED'));
   }
 });
+
+test('内页与不同厂的新版封面有独立的纸张和装订资料', () => {
+  const { components, binding, vendorOffers } = JSON.parse(read('components.json'));
+  const inner = components.find(row => row.kind === 'inner');
+  const cover = components.find(row => row.kind === 'cover');
+  assert(inner.plant !== cover.plant);
+  assert(inner.compatibleWith.includes(cover.id) && cover.compatibleWith.includes(inner.id));
+  assert(facts.some(row => row.bundle === inner.bundle && row.sheets === inner.printed));
+  assert(binding.every(row => cover.allowedDistricts.includes(row.district)));
+  assert(vendorOffers.every(row => press.stock.some(stock => stock.id === row.lot)));
+});
