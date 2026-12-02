@@ -1,0 +1,8 @@
+{
+  "slots":[
+    {"id":"P-A-7","plant":"Amble","paper":"P48","groupId":"G-48","from":"2027-05-19T02:00:00Z","until":"2027-05-19T03:30:00Z","maxGood":16100,"changeMinutes":22,"stock":"SL-77"},
+    {"id":"P-B-9","plant":"Banner","paper":"P48","groupId":null,"from":"2027-05-19T02:45:00Z","until":"2027-05-19T04:20:00Z","maxGood":8300,"changeMinutes":34,"stock":"SL-81"}
+  ],
+  "stock":[{"id":"SL-77","paper":"P48","maxSheets":18800},{"id":"SL-81","paper":"P48","maxSheets":9100}],
+  "routes":[{"id":"J-10","district":"Willow","departs":"2027-05-19T04:05:00Z","due":"2027-05-19T04:45:00Z","copies":7000},{"id":"J-17","district":"East","departs":"2027-05-19T04:40:00Z","due":"2027-05-19T05:25:00Z","copies":6500},{"id":"J-19","district":"Dock","departs":"2027-05-19T04:38:00Z","due":"2027-05-19T05:45:00Z","copies":3800}]
+}

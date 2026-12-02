@@ -1,0 +1,7 @@
+{
+  "editions":[
+    {"id":"W-31","districts":["Willow"],"date":"2027-05-19","paper":"P48","proof":"S-45","digest":"1234567890abcdef","topic":"schools","slot":"front-lower","status":"APPROVED"},
+    {"id":"E-32","districts":["East","Dock"],"date":"2027-05-19","paper":"P48","proof":"S-46","digest":"789abcdeffedcba1","topic":"market","slot":"front-lower","status":"APPROVED"},
+    {"id":"E-33","districts":["East"],"date":"2027-05-20","paper":"P48","proof":"S-47","digest":"abcdef321abcdef3","topic":"market","slot":"front-lower","status":"APPROVED"}
+  ]
+}
