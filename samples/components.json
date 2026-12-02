@@ -1,0 +1,5 @@
+{
+  "components":[{"id":"I-E-9","edition":"E-32","kind":"inner","proof":"S-46","printed":2100,"state":"QUARANTINE","plant":"Amble","bundle":"B-17","compatibleWith":["C-E-19"]},{"id":"C-E-19","edition":"E-32","kind":"cover","proof":"S-46","printed":0,"state":"APPROVED","plant":"Banner","compatibleWith":["I-E-9"],"allowedDistricts":["East"]}],
+  "binding":[{"id":"BN-13","plant":"Banner","paper":"P48","starts":"2027-05-19T03:37:00Z","ends":"2027-05-19T04:19:00Z","copies":1900,"district":"East"}],
+  "vendorOffers":[{"supplier":"Paper-C","lot":"SL-77","kind":"scrapReturn","minorPerSheet":12,"currency":"XEN","validTo":"2027-05-20T17:00:00Z"}]
+}
